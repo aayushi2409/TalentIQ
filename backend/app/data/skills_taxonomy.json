@@ -1,0 +1,669 @@
+{
+ "skills": [
+  {
+   "name": "python",
+   "category": "language",
+   "aliases": [
+    "py"
+   ]
+  },
+  {
+   "name": "java",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "javascript",
+   "category": "language",
+   "aliases": [
+    "js",
+    "ecmascript",
+    "es6"
+   ]
+  },
+  {
+   "name": "typescript",
+   "category": "language",
+   "aliases": [
+    "ts"
+   ]
+  },
+  {
+   "name": "c++",
+   "category": "language",
+   "aliases": [
+    "cpp"
+   ]
+  },
+  {
+   "name": "c#",
+   "category": "language",
+   "aliases": [
+    "csharp",
+    "c sharp"
+   ]
+  },
+  {
+   "name": "golang",
+   "category": "language",
+   "aliases": [
+    "go lang"
+   ]
+  },
+  {
+   "name": "rust",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "php",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "ruby",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "kotlin",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "swift",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "scala",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "name": "sql",
+   "category": "language",
+   "aliases": [
+    "structured query language"
+   ]
+  },
+  {
+   "name": "html",
+   "category": "web",
+   "aliases": [
+    "html5"
+   ]
+  },
+  {
+   "name": "css",
+   "category": "web",
+   "aliases": [
+    "css3"
+   ]
+  },
+  {
+   "name": "react",
+   "category": "frontend",
+   "aliases": [
+    "react.js",
+    "reactjs"
+   ]
+  },
+  {
+   "name": "angular",
+   "category": "frontend",
+   "aliases": [
+    "angularjs"
+   ]
+  },
+  {
+   "name": "vue",
+   "category": "frontend",
+   "aliases": [
+    "vue.js",
+    "vuejs"
+   ]
+  },
+  {
+   "name": "next.js",
+   "category": "frontend",
+   "aliases": [
+    "nextjs"
+   ]
+  },
+  {
+   "name": "tailwind css",
+   "category": "frontend",
+   "aliases": [
+    "tailwind"
+   ]
+  },
+  {
+   "name": "redux",
+   "category": "frontend",
+   "aliases": []
+  },
+  {
+   "name": "node.js",
+   "category": "backend",
+   "aliases": [
+    "nodejs"
+   ]
+  },
+  {
+   "name": "express.js",
+   "category": "backend",
+   "aliases": [
+    "expressjs",
+    "express js"
+   ]
+  },
+  {
+   "name": "fastapi",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "name": "django",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "name": "flask",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "name": "spring boot",
+   "category": "backend",
+   "aliases": [
+    "springboot"
+   ]
+  },
+  {
+   "name": ".net",
+   "category": "backend",
+   "aliases": [
+    "dotnet",
+    "asp.net"
+   ]
+  },
+  {
+   "name": "graphql",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "name": "rest api",
+   "category": "backend",
+   "aliases": [
+    "restful api",
+    "rest apis",
+    "restful apis"
+   ]
+  },
+  {
+   "name": "microservices",
+   "category": "architecture",
+   "aliases": [
+    "microservice"
+   ]
+  },
+  {
+   "name": "postgresql",
+   "category": "database",
+   "aliases": [
+    "postgres"
+   ]
+  },
+  {
+   "name": "mysql",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "name": "mongodb",
+   "category": "database",
+   "aliases": [
+    "mongo"
+   ]
+  },
+  {
+   "name": "redis",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "name": "sqlite",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "name": "sqlalchemy",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "name": "elasticsearch",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "name": "oracle",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "name": "git",
+   "category": "tools",
+   "aliases": []
+  },
+  {
+   "name": "github",
+   "category": "tools",
+   "aliases": []
+  },
+  {
+   "name": "gitlab",
+   "category": "tools",
+   "aliases": []
+  },
+  {
+   "name": "jira",
+   "category": "tools",
+   "aliases": []
+  },
+  {
+   "name": "linux",
+   "category": "tools",
+   "aliases": []
+  },
+  {
+   "name": "docker",
+   "category": "devops",
+   "aliases": [
+    "containerization"
+   ]
+  },
+  {
+   "name": "kubernetes",
+   "category": "devops",
+   "aliases": [
+    "k8s"
+   ]
+  },
+  {
+   "name": "aws",
+   "category": "cloud",
+   "aliases": [
+    "amazon web services"
+   ]
+  },
+  {
+   "name": "azure",
+   "category": "cloud",
+   "aliases": [
+    "microsoft azure"
+   ]
+  },
+  {
+   "name": "gcp",
+   "category": "cloud",
+   "aliases": [
+    "google cloud",
+    "google cloud platform"
+   ]
+  },
+  {
+   "name": "terraform",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "name": "jenkins",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "name": "ci/cd",
+   "category": "devops",
+   "aliases": [
+    "cicd",
+    "continuous integration"
+   ]
+  },
+  {
+   "name": "ansible",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "name": "nginx",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "name": "machine learning",
+   "category": "ml",
+   "aliases": [
+    "ml"
+   ]
+  },
+  {
+   "name": "deep learning",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "natural language processing",
+   "category": "ml",
+   "aliases": [
+    "nlp"
+   ]
+  },
+  {
+   "name": "computer vision",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "scikit-learn",
+   "category": "ml",
+   "aliases": [
+    "sklearn",
+    "scikit learn"
+   ]
+  },
+  {
+   "name": "tensorflow",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "pytorch",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "keras",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "pandas",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "numpy",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "matplotlib",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "spacy",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "transformers",
+   "category": "ml",
+   "aliases": [
+    "hugging face",
+    "huggingface"
+   ]
+  },
+  {
+   "name": "sentence transformers",
+   "category": "ml",
+   "aliases": [
+    "sentence-transformers"
+   ]
+  },
+  {
+   "name": "faiss",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "generative ai",
+   "category": "ml",
+   "aliases": [
+    "genai",
+    "gen ai",
+    "llm",
+    "llms",
+    "large language models"
+   ]
+  },
+  {
+   "name": "rag",
+   "category": "ml",
+   "aliases": [
+    "retrieval augmented generation",
+    "retrieval-augmented generation"
+   ]
+  },
+  {
+   "name": "prompt engineering",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "opencv",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "xgboost",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "name": "data analysis",
+   "category": "data",
+   "aliases": [
+    "data analytics"
+   ]
+  },
+  {
+   "name": "data visualization",
+   "category": "data",
+   "aliases": [
+    "data visualisation"
+   ]
+  },
+  {
+   "name": "power bi",
+   "category": "data",
+   "aliases": [
+    "powerbi"
+   ]
+  },
+  {
+   "name": "tableau",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "excel",
+   "category": "data",
+   "aliases": [
+    "microsoft excel"
+   ]
+  },
+  {
+   "name": "spark",
+   "category": "data",
+   "aliases": [
+    "apache spark",
+    "pyspark"
+   ]
+  },
+  {
+   "name": "hadoop",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "kafka",
+   "category": "data",
+   "aliases": [
+    "apache kafka"
+   ]
+  },
+  {
+   "name": "airflow",
+   "category": "data",
+   "aliases": [
+    "apache airflow"
+   ]
+  },
+  {
+   "name": "etl",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "name": "statistics",
+   "category": "data",
+   "aliases": [
+    "statistical analysis"
+   ]
+  },
+  {
+   "name": "unit testing",
+   "category": "testing",
+   "aliases": [
+    "unit tests"
+   ]
+  },
+  {
+   "name": "pytest",
+   "category": "testing",
+   "aliases": []
+  },
+  {
+   "name": "junit",
+   "category": "testing",
+   "aliases": []
+  },
+  {
+   "name": "selenium",
+   "category": "testing",
+   "aliases": []
+  },
+  {
+   "name": "jest",
+   "category": "testing",
+   "aliases": []
+  },
+  {
+   "name": "test automation",
+   "category": "testing",
+   "aliases": [
+    "automation testing"
+   ]
+  },
+  {
+   "name": "agile",
+   "category": "process",
+   "aliases": [
+    "scrum"
+   ]
+  },
+  {
+   "name": "cybersecurity",
+   "category": "security",
+   "aliases": [
+    "information security"
+   ]
+  },
+  {
+   "name": "oauth",
+   "category": "security",
+   "aliases": [
+    "oauth2"
+   ]
+  },
+  {
+   "name": "jwt",
+   "category": "security",
+   "aliases": [
+    "json web token"
+   ]
+  },
+  {
+   "name": "react native",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "name": "flutter",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "name": "android",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "name": "ios",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "name": "figma",
+   "category": "design",
+   "aliases": []
+  },
+  {
+   "name": "ui/ux",
+   "category": "design",
+   "aliases": [
+    "ux",
+    "ui design",
+    "ux design"
+   ]
+  },
+  {
+   "name": "communication",
+   "category": "soft",
+   "aliases": [
+    "communication skills"
+   ]
+  },
+  {
+   "name": "leadership",
+   "category": "soft",
+   "aliases": [
+    "team leadership"
+   ]
+  },
+  {
+   "name": "problem solving",
+   "category": "soft",
+   "aliases": [
+    "problem-solving"
+   ]
+  },
+  {
+   "name": "teamwork",
+   "category": "soft",
+   "aliases": [
+    "collaboration",
+    "team player"
+   ]
+  },
+  {
+   "name": "project management",
+   "category": "soft",
+   "aliases": []
+  }
+ ]
+}

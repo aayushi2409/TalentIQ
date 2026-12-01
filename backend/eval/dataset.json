@@ -1,0 +1,118 @@
+{
+ "_note": "SYNTHETIC demonstration dataset written by the project author. 14 resumes x 3 jobs. Grades: 2 strong fit, 1 partial fit, 0 not a fit. Too small to support general accuracy claims.",
+ "jobs": {
+  "J1": {
+   "title": "Backend Python Engineer",
+   "required": [
+    "python",
+    "fastapi",
+    "postgresql",
+    "docker",
+    "rest api"
+   ],
+   "preferred": [
+    "aws",
+    "redis"
+   ],
+   "min_years": 3,
+   "description": "We need a backend engineer with 3+ years of experience building REST APIs in Python with FastAPI and PostgreSQL. You will containerise services with Docker. Experience with AWS and Redis is a plus."
+  },
+  "J2": {
+   "title": "Machine Learning Engineer",
+   "required": [
+    "python",
+    "machine learning",
+    "scikit-learn",
+    "natural language processing"
+   ],
+   "preferred": [
+    "pytorch",
+    "docker"
+   ],
+   "min_years": 2,
+   "description": "Machine learning engineer with 2+ years of experience to build text classification and search systems. Python, scikit-learn and natural language processing are required. PyTorch and Docker are a plus."
+  },
+  "J3": {
+   "title": "Frontend React Developer",
+   "required": [
+    "react",
+    "javascript",
+    "html",
+    "css",
+    "typescript"
+   ],
+   "preferred": [
+    "tailwind css",
+    "jest"
+   ],
+   "min_years": 2,
+   "description": "Frontend developer with 2+ years of experience building user interfaces with React, JavaScript and TypeScript, plus solid HTML and CSS. Tailwind CSS and Jest testing are a plus."
+  }
+ },
+ "resumes": {
+  "R1": "Backend developer with 4 years of experience.\nBuilt REST APIs in Python using FastAPI and PostgreSQL. Containerised services with Docker and deployed on AWS. Used Redis for caching.",
+  "R2": "Software engineer with 3 years of experience.\nDeveloped web services in Python with Django and MySQL. Designed REST APIs and packaged them with Docker.",
+  "R3": "Machine learning engineer with 3 years of experience.\nTrained text classifiers in Python with scikit-learn and spaCy for natural language processing. Built deep learning models in PyTorch and shipped them with Docker.",
+  "R4": "Data scientist with 2 years of experience.\nUsed Python, pandas and scikit-learn for machine learning on tabular data. Applied statistics to customer churn analysis.",
+  "R5": "Researcher with 2 years of experience.\nFine-tuned transformer models from Hugging Face for language understanding, named entity recognition and document classification. Wrote training pipelines in Python.",
+  "R6": "Frontend developer with 3 years of experience.\nBuilt interfaces with React, TypeScript and Redux. Styled with Tailwind CSS, HTML and CSS. Wrote component tests with Jest.",
+  "R7": "Junior web developer with 1 year of experience.\nBuilt small websites using HTML, CSS and JavaScript, and a first React app.",
+  "R8": "Full stack developer with 3 years of experience.\nBuilt dashboards in React and TypeScript with JavaScript, HTML and CSS. Wrote Node.js services backed by PostgreSQL and deployed with Docker.",
+  "R9": "Java developer with 5 years of experience.\nBuilt microservices with Spring Boot and MySQL, deployed on Kubernetes.",
+  "R10": "Fresher.\nSkills: Python, FastAPI, PostgreSQL, Docker, AWS, Redis, React, TypeScript, JavaScript, HTML, CSS, machine learning, scikit-learn, natural language processing, PyTorch, REST API.",
+  "R11": "Marketing manager with 6 years of experience.\nLed SEO and social campaigns, strong communication and leadership, managed agency budgets.",
+  "R12": "DevOps engineer with 4 years of experience.\nManaged Docker and Kubernetes clusters on AWS with Terraform. Wrote automation scripts in Python on Linux.",
+  "R13": "Backend developer with 2 years of experience.\nBuilt REST APIs in Python with Flask and PostgreSQL, containerised with Docker.",
+  "R14": "Machine learning intern with 1 year of experience.\nProject: sentiment analysis using natural language processing, scikit-learn and Python."
+ },
+ "grades": {
+  "J1": {
+   "R1": 2,
+   "R2": 1,
+   "R3": 1,
+   "R4": 0,
+   "R5": 0,
+   "R6": 0,
+   "R7": 0,
+   "R8": 1,
+   "R9": 0,
+   "R10": 0,
+   "R11": 0,
+   "R12": 1,
+   "R13": 1,
+   "R14": 0
+  },
+  "J2": {
+   "R1": 0,
+   "R2": 0,
+   "R3": 2,
+   "R4": 1,
+   "R5": 2,
+   "R6": 0,
+   "R7": 0,
+   "R8": 0,
+   "R9": 0,
+   "R10": 0,
+   "R11": 0,
+   "R12": 0,
+   "R13": 0,
+   "R14": 1
+  },
+  "J3": {
+   "R1": 0,
+   "R2": 0,
+   "R3": 0,
+   "R4": 0,
+   "R5": 0,
+   "R6": 2,
+   "R7": 1,
+   "R8": 2,
+   "R9": 0,
+   "R10": 0,
+   "R11": 0,
+   "R12": 0,
+   "R13": 0,
+   "R14": 0
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "k": 3,
+ "semantic_available": false,
+ "results": {
+  "keyword": {
+   "precision@3": 0.6667,
+   "recall@3": 0.5,
+   "ndcg@3": 0.7085,
+   "mrr": 0.8333
+  },
+  "tfidf": {
+   "precision@3": 0.7778,
+   "recall@3": 0.6111,
+   "ndcg@3": 0.8427,
+   "mrr": 1.0
+  },
+  "hybrid": {
+   "precision@3": 0.7778,
+   "recall@3": 0.6111,
+   "ndcg@3": 0.8321,
+   "mrr": 1.0
+  }
+ }
+}

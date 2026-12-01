@@ -1,0 +1,16 @@
+# Starts PostgreSQL for local development:  docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: talentiq
+      POSTGRES_PASSWORD: talentiq
+      POSTGRES_DB: talentiq
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U talentiq"]
+      interval: 5s
+      retries: 10
+volumes:
+  pgdata:
