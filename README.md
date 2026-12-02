@@ -5,6 +5,11 @@ Live Website: https://talentiq-inky.vercel.app
 
 Backend API Documentation: https://talentiq-1-sb9w.onrender.com/docs
 
+## ⚡ Deployment Note
+
+The backend is hosted on Render's free tier. Due to automatic inactivity-based suspension, the first API request after a period of inactivity may take some time while the service starts.
+Subsequent requests should be faster once the backend is active.
+
 TalentIQ is an AI-powered recruitment intelligence SaaS platform that helps recruiters manage candidates, job openings, resumes, and candidate-job matching.
 
 A web app for HR recruiters: create jobs, bulk-upload resumes, get **explainable** candidate-to-job match scores, use Gemini for evidence-grounded summaries and interview questions, ask a RAG assistant questions about your candidates, and manage the hiring pipeline.
