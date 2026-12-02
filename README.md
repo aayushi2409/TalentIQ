@@ -1,4 +1,11 @@
 # TalentIQ: AI-assisted recruitment intelligence
+🚀 Live Demo
+
+Live Website: https://talentiq-inky.vercel.app
+
+Backend API Documentation: https://talentiq-1-sb9w.onrender.com/docs
+
+TalentIQ is an AI-powered recruitment intelligence SaaS platform that helps recruiters manage candidates, job openings, resumes, and candidate-job matching.
 
 A web app for HR recruiters: create jobs, bulk-upload resumes, get **explainable** candidate-to-job match scores, use Gemini for evidence-grounded summaries and interview questions, ask a RAG assistant questions about your candidates, and manage the hiring pipeline.
 
